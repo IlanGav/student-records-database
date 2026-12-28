@@ -1,5 +1,7 @@
 # Student records database
 
+> Part of my portfolio: [ilangav.github.io](https://ilangav.github.io/projects/student-records.html)
+
 Redesign of a university department's student records (students, courses, marks, absences, admissions) from raw CSV exports into a normalised Oracle database, then SQL views for statistics and management reporting. Second-semester project at IUT Montpellier-Sète (SAÉ S2.04, *Using a database*, April 2026).
 
 ## The brief
@@ -36,7 +38,7 @@ The CSV data set is not included: it belongs to the course.
 
 ## My contribution
 
-Team of four students. We built the model together, then shared the migration script and the reporting views.
+Team of four students. I designed most of the model and wrote most of the migration script and the reporting views.
 
 ## What I learned
 
